@@ -23,7 +23,7 @@ function run_python_verifier(string $input, string $inputType, string $mode = 'f
         return ['ok' => false, 'error' => 'Verification script verify.py not found.'];
     }
 
-    $pythonBin = is_file(PYTHON_EXECUTABLE) ? PYTHON_EXECUTABLE : 'python';
+    $pythonBin = is_file(PYTHON_EXECUTABLE) ? PYTHON_EXECUTABLE : 'python3';
     $cmd = escapeshellarg($pythonBin) . ' ' . escapeshellarg($scriptPath);
 
     $descriptors = [
